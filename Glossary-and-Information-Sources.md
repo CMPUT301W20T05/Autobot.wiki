@@ -8,6 +8,5 @@ A **DriverLog**asks the user to enter his/her username(email) to login to his/he
 A **RiderLog**asks the user to enter his/her username(email) to login to his/her specified rider home page.\
 A **SignAct**provides access for new users to sign up. It only has the function to sign up by email at this point.\
 
-
 # Information Source #
 ...
