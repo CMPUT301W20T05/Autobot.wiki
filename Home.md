@@ -1,7 +1,7 @@
 Welcome to the Autobot wiki!
 
 # Project Summary #
-Autobot is a project for CMPUT301.  The objective is to design and implement a simple, attractive, and easy-to-use Android application. he end result will be a mobile application that allows ...
+Autobot is a project for CMPUT301.  The objective is to design and implement a simple, attractive, and easy-to-use Android application. The end result will be a mobile application which provides a convenient stage for customer and driver to pull a trip request, accept request and pay online.
 # Project Contents #
 [Project Part 2](https://github.com/CMPUT301W20T05/Autobot/wiki/Project-Part-2)\
 \
