@@ -1,1 +1,0 @@
-/Users/crispeng/Desktop/Screen Shot 2020-02-13 at 2.25.45 PM.png
