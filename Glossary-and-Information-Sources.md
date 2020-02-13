@@ -1,9 +1,9 @@
 # Glossary #
-A **User** interface represents the user of this app. It can be implemented by a Driver object and a Rider object. Each of them has a username.
+A **User** object represents the user of this app. It can be implemented by a Driver object and a Rider object. Each of them has a username. Each of them has a profile object, payment object and a historyTripList object.
 
-A **Driver** object implements the User interface. Each of them has a profile object, payment object and a historyTrip object.
+A **Driver** object implements the User object. 
 
-A **Rider** object implements the User interface. Each of them has a profile object, payment object and a historyTripList object.
+A **Rider** object implements the User object. 
 
 A **Profile** object represent the profile of a user(diver/user objects). 
 
