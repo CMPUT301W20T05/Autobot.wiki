@@ -11,7 +11,7 @@ A **Payment** object represent the payment of a user use to pay for a ride.
 
 A **PaymentList** is a list of payment object belonging to a specific user.
 
-A **HistoryTripList** is a list of completed journeys of a user.
+A **HistoryTripList** is a list of completed rides of a user.
 
 A **Vehicle** object represents the vehicle that a driver owns. Each of them has a Vehicle Identification Number.
 
