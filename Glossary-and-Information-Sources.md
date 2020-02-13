@@ -3,7 +3,7 @@ A **User** interface represents the user of this app. It can be implemented by a
 
 A **Driver** object implements the User interface.
 
-A **Rider** object implements the User interface.\
+A **Rider** object implements the User interface.
 A **Map** object contains a fragment of the google map, and each location string of its related User object will be shown on this map fragment. The google map API will be used.\
 A **LoginAct** interface can be implemented by DriverLog and RiderLog.\
 A **DriverLog** asks the user to enter his/her username(email) to login to his/her specified driver home page.\
