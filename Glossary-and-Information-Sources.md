@@ -6,7 +6,7 @@ A **Map** object contains a fragment of the google map, and each location string
 A **LoginAct** interface can be implemented by DriverLog and RiderLog.\
 A **DriverLog** asks the user to enter his/her username(email) to login to his/her specified driver home page.\
 A **RiderLog** asks the user to enter his/her username(email) to login to his/her specified rider home page.\
-A **SignAct** provides access for new users to sign up. It only has the function to sign up by email at this point.\
+A **SignAct** provides access for new users to sign up. It only has the function to sign up by email at this point.
 
 
 # Information Source #
