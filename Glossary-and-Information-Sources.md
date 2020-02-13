@@ -7,7 +7,7 @@ A **Rider** object implements the User interface.
 
 A **Vehicle** object represents the vehicle that a driver uses. Each of them has a Vehicle Identification Number.
 
-A **Request** object represents the request that the a user pulls in this app. Each of them has a request ID.
+A **Request** object represents the request that the a user pulls in this app. Each of them contains a request ID, a driver object and a rider object, and some other attributes related to the request.
 
 A **Bill** object represents the fare that a request makes after the request completed.
 
