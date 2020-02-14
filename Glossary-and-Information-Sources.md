@@ -14,7 +14,23 @@ The login page of the app, people can login using their email account, or click 
 
 **SignUpPage**
 
-The sign up page of the app, people can sign up here using their phone number or email account to become a user of the app. User have to declare what role they want to be, either a driver or a rider.
+The sign up page of the app, people can sign up here using their phone number or email account to become a user of the app. 
+
+**ChooseType**
+
+A page to declare the role. User have to declare what role they want to be in this page, either a driver or a rider.
+
+**UserInterface**
+
+
+
+**RiderInterface**
+
+The page for riders(customers), user can have further steps of making requests here.
+
+**DriverInterface**
+
+The page for drivers, user can have further steps of making requests here.
 
 **User**
 
@@ -28,7 +44,7 @@ The user in the app, make the ride for the rider(customer).
 
 The customer in the app, can request a ride in the app.
 
-A **Profile** object represent the profile of a user(diver/user objects). 
+
 
 A **Payment** object represent the payment of a user use to pay for a ride.
 
