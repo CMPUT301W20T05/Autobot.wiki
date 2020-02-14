@@ -5,4 +5,6 @@
 \
 [Object_Oriented Analysis](https://github.com/CMPUT301W20T05/Autobot/wiki/Object-Oriented-Analysis-Part-2)\
 \
-[Glossary and Information Sources](https://github.com/CMPUT301W20T05/Autobot/wiki/Glossary-and-Information-Sources)
+[Glossary and Information Sources](https://github.com/CMPUT301W20T05/Autobot/wiki/Glossary-and-Information-Sources)\
+\
+[Citation](https://github.com/CMPUT301W20T05/Autobot/wiki/Citation)
