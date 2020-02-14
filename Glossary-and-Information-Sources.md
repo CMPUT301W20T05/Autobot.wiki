@@ -1,9 +1,20 @@
 # Glossary #
-A **User** object represents the user of this app. It can be implemented by a Driver object and a Rider object. Each of them has a username. Each of them has a profile object, payment object and a historyTripList object.
 
-A **Driver** object implements the User object. 
+**StartPage**
 
-A **Rider** object implements the User object. 
+The first page that lead the user to use the app.
+
+**User**
+
+The user of this app. It can be either a driver or a rider. Each user has a user name.
+
+**Driver**
+
+The user in the app, make the ride for the rider(customer). 
+
+**Rider** 
+
+The customer in the app, can request a ride in the app.
 
 A **Profile** object represent the profile of a user(diver/user objects). 
 
