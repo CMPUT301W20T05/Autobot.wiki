@@ -5,7 +5,7 @@ Autobot is a project for CMPUT301.  The objective is to design and implement a s
 # Development Team #
 |  Name  |  CCID  |  Gender  |  Contact them  |
 |--------|--------|----------|---------|
-|Xuechun Qu|xqiu1|female|xqiu1@ualberta.ca|
+|Xuechun Qiu|xqiu1|female|xqiu1@ualberta.ca|
 |Jiaxi Lyu|jlyu3|male|jlyu3@ualberta.ca|
 |Yiping Peng|yiping1|male|yiping1@ualberta.ca|
 |Weida Wang|weida|male|weida@ualberta.ca|
