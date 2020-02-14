@@ -1,82 +1,82 @@
 # Glossary #
 
-**StartPage**
+***StartPage**
 
 is the first page of the app, it leads people to use the app. People can login here by choosing their login method or sign up here if they haven't signed up.
 
-**LoginByPhoneNumberPage**
+***LoginByPhoneNumberPage**
 
 is a login page of the app, people can login using their phone number, or click the SignUp button to use their phone number to sign up.
 
-**LoginByEmailPage**
+***LoginByEmailPage**
 
 is a login page of the app, people can login using their email account, or click the SignUp button to use their email account to sign up.
 
-**SignUpPage**
+***SignUpPage**
 
 is the sign up page of the app, people can sign up here using their phone number or email account to become a user of the app. 
 
-**ChooseType**
+***ChooseType**
 
 is a page to declare the role. User have to declare what role they want to be in this page, either a driver or a rider.
 
-**UserInterface**
+***UserInterface**
 
 is the user interface, which has the RiderInterface and the DriverInterface.
 
-**RiderInterface**
+***RiderInterface**
 
 is the main page for riders(customers). user can have further steps of making requests here.
 
-**DriverInterface**
+***DriverInterface**
 
 is the page for drivers, user can have further steps of making requests here.
 
-**CreateRequestPage**
+***CreateRequestPage**
 
 is a page where Riders and drivers can have further steps to make requests and accept requests.
 
-**User**
+***User**
 
 is the user of this app. It can be either a driver or a rider. Each user has a user name.
 
-**Driver**
+***Driver**
 
 is the driver in the app, make the ride for the rider(customer). 
 
-**Rider** 
+***Rider** 
 
 is the customer in the app, can request a ride in the app.
 
-**Map** 
+***Map** 
 
 is the map of the real world, used for confirming locations.
 
-**Location**
+***Location**
 
 is a kind of position to check where the users are or to check where they want to go.
 
-**Request**
+***Request**
 
 is a method. A way for user to get help or offer help is to post a request or accept a request. Riders can post request to get help to get them to where they want. Drivers can accept requests to provide a help to the riders. A request also contain a lot of information about what the trip is like, for instance, it contains a start location and a final location, etc.
 
-**RequestDetailPage**
+***RequestDetailPage**
 
 is a page that contains information of a request, user can check information here.
 
-**MyRequestHistoryListPage**
+***MyRequestHistoryListPage**
 
 is a page that contains a user's all history requests, and also contains the information of each request inside the page.
 
-**UserProfileEditPage**
+***UserProfileEditPage**
 
 is a page where user can edit their profile information.
 
-**PaymentInformationPage**
+***PaymentInformationPage**
 
 is a page for the users to add the payment methods, including input information about the billing.
 
-**PayInfo**
+***PayInfo**
 
 is a page that contains all payment methods that a user have in the app, it contains a lot of information about the user, such as the billing address, card number, etc.
  
