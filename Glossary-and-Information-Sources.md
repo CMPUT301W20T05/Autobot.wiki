@@ -36,8 +36,14 @@ A **RiderLog** asks the user to enter his/her username(email) to login to his/he
 A **SignAct** provides access for new users to sign up. It only has the function to sign up by email at this point.
  
 # Information Source #
-1. get some idea about the app design
+1. get some ideas about the app design
 https://www.youtube.com/watch?v=C2__F-itGXA&t=112s
+2. get some ideas about the app design from Uber.
+3. get some ideas about the app design from 
+https://www.didiglobal.com/
+4. get some ideas about the app design from 
+https://github.com/CMPUT301F19T20/MoodDiary
+
 
 # License #
 Copyright (c) 2019 CMPUT301W20T05
