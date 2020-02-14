@@ -36,4 +36,5 @@ A **RiderLog** asks the user to enter his/her username(email) to login to his/he
 A **SignAct** provides access for new users to sign up. It only has the function to sign up by email at this point.
  
 # Information Source #
-...
+1. get some idea about the app design
+https://www.youtube.com/watch?v=C2__F-itGXA&t=112s
