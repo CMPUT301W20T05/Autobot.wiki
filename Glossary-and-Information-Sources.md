@@ -2,7 +2,19 @@
 
 **StartPage**
 
-The first page that lead the user to use the app.
+The start page is the first page of the app, it leads people to use the app. People can login here by choosing their login method or sign up here if they haven't signed up.
+
+**LoginByPhoneNumberPage**
+
+The login page of the app, people can login using their phone number, or click the SignUp button to use their phone number to sign up.
+
+**LoginByEmailPage**
+
+The login page of the app, people can login using their email account, or click the SignUp button to use their email account to sign up.
+
+**SignUpPage**
+
+The sign up page of the app, people can sign up here using their phone number or email account to become a user of the app. User have to declare what role they want to be, either a driver or a rider.
 
 **User**
 
