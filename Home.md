@@ -3,7 +3,7 @@ Welcome to the Autobot wiki!
 # Project Summary #
 Autobot is a project for CMPUT301.  The objective is to design and implement a simple, attractive, and easy-to-use Android application. The end result will be a mobile application which provides a convenient stage for customer and driver to pull a trip request, accept request and pay online.
 # Development Team #
-|  Name  |  CCID  |  Gender  |  email  |
+|  Name  |  CCID  |  Gender  |  Contact them  |
 |--------|--------|----------|---------|
 |Xuechun Qu|xqiu1|female|xqiu1@ualberta.ca|
 |Jiaxi Lyu|jlyu3|male|jlyu3@ualberta.ca|
