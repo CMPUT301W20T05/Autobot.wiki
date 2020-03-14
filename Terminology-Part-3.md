@@ -1,11 +1,11 @@
 ### Driver
 This interface is the driver interface which include driver's method
 
-Driver home page:handle the event that drive search satisfied active requests.
+### Driver home page:handle the event that drive search satisfied active requests.
 
-Show detail of selected active: Show the detail of the selected requests and process the acceptance.
+### Show detail of selected active: Show the detail of the selected requests and process the acceptance.
 
-Drive finish order:handle the event which is after driver arrive the destination.
+### Drive finish order:handle the event which is after driver arrive the destination.
 
 ### Rider
 This interface is the rider interface which include rider's method
