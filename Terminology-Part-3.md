@@ -3,11 +3,7 @@ This interface is the driver interface which include driver's method
 
 Driver home page:handle the event that drive search satisfied active requests.
 
-active request adapter
-
-active request fragment
-
-Show detail of selected active 
+Show detail of selected active: Show the detail of the selected requests and process the acceptance.
 
 request fragment
 
