@@ -23,3 +23,11 @@ This activity is the next page of HomePageActivity. Rider can choose differnt ca
 This activity is the next page of UCurreqeust. Rider can see their current request and wait for a driver to accept it.
 ### DriverIsOnTheWay
 This activity is showed when a request is accepted by a driver. Rider can see the driver's profile and make a phone call to the driver. Rider can also cancel the order before driver arrived.
+### Order Complete
+This activity is showed when the trip ends. Rider can see the origin and destination of the trip. Besides, he can also tip the driver
+### Order info
+When rider is waiting for the driver to pick up him, he can check more details about the trip.
+### QR Code
+This activity will generate a qrcode based on the fare of the trip. Rider can scan it.
+### Rate Driver
+At this step, rider can leave the comments for his trip and driver. He could also rate driver by pressing on good thumb or bad thumb. At last, the whole process of this trip is end.
