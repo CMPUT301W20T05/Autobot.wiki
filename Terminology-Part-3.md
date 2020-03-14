@@ -1,4 +1,4 @@
-A **ActiveRequestsAdapter** class is the class to create the listview for active requests./n
+A **ActiveRequestsAdapter** class is the class to create the listview for active requests.\n
 A **ActiverequestsFragment** class is the list view of active requests.
 A **AddPaymentFragment** class is the fragment ask user to add payment information.
 A **BaseActivity** is a activity which will go through the whole projects and provide some functions to other activiies.
