@@ -22,6 +22,12 @@ This activity is the next page of HomePageActivity. Rider can choose differnt ca
 This activity is the next page of UCurreqeust. Rider can see their current request and wait for a driver to accept it.
 ### DriverIsOnTheWay
 This activity is showed when a request is accepted by a driver. Rider can see the driver's profile and make a phone call to the driver. Rider can also cancel the order before driver arrived.
+### Sign Up
+This activity is to create a new account include Phone number and User Name
+### Set Password
+This activity is to set password and store information to basement
+### Log in
+This activity is to log in with Username or phone number by password.It will depend on user type turn to different page.
 ### Order Complete
 This activity is showed when the trip ends. Rider can see the origin and destination of the trip. Besides, he can also tip the driver
 ### Order info
