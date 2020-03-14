@@ -1,0 +1,1 @@
+This activity is the page for order complete, user can see orgin and destination location. Besides, user can also tip the driver
