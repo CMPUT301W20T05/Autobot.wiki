@@ -1,9 +1,9 @@
-***ActiveRequestsAdapter***
- class is the class to create the listview for active requests.\nA **ActiverequestsFragment**
+# ***ActiveRequestsAdapter***
+ class is the class to create the listview for active requests.\nA #***ActiverequestsFragment***
  class is thelist view of active requests.
-***AddPaymentFragment***
+#***AddPaymentFragment***
  class is the fragment ask user to add payment information.
-***BaseActivity***
+#***BaseActivity***
  is a activity which will go through the whole projects and provide some functions to other activiies.
 A **CardTypeItem** is a object of payment Card type.
 A **CardTypeItemAdapter** provide the list of card types.
