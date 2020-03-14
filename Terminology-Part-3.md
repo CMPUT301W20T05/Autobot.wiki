@@ -31,9 +31,9 @@ When rider is waiting for the driver to pick up him, he can check more details a
 This activity will generate a qrcode based on the fare of the trip. Rider can scan it.
 ### Rate Driver
 At this step, rider can leave the comments for his trip and driver. He could also rate driver by pressing on good thumb or bad thumb. At last, the whole process of this trip is end.
-###EditProfilePage
+### EditProfilePage
 At this fragment, user can edit their profile information, and save the changes into the database.
-###AddPaymentFragment
+### AddPaymentFragment
 At this fragment, user can add the payment method into the payment collection.
-###PaymentInformationFragment
+### PaymentInformationFragment
 At this fragment, user can view their payment information, like the cards they have added, card types, etc. User can also choose to click the button to jump to AddPaymentFragment to add fragment.
